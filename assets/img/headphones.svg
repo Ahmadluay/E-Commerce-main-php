@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Wireless headphones">
+  <rect width="640" height="480" fill="#e8f6f9"/>
+  <circle cx="320" cy="260" r="150" fill="#ffffff"/>
+  <path d="M190 270v-65c0-73 58-125 130-125s130 52 130 125v65" fill="none" stroke="#176b87" stroke-width="34" stroke-linecap="round"/>
+  <rect x="145" y="245" width="86" height="120" rx="30" fill="#0f4c5c"/>
+  <rect x="409" y="245" width="86" height="120" rx="30" fill="#0f4c5c"/>
+  <path d="M230 380c58 28 122 28 180 0" fill="none" stroke="#d97706" stroke-width="16" stroke-linecap="round"/>
+</svg>

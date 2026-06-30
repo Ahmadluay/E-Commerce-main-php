@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Ceramic mug set">
+  <rect width="640" height="480" fill="#fff7ed"/>
+  <g fill="#ffffff" stroke="#176b87" stroke-width="14">
+    <path d="M175 185h105v120a45 45 0 0 1-45 45h-15a45 45 0 0 1-45-45z"/>
+    <path d="M280 225h28a35 35 0 0 1 0 70h-28"/>
+    <path d="M340 185h105v120a45 45 0 0 1-45 45h-15a45 45 0 0 1-45-45z"/>
+    <path d="M445 225h28a35 35 0 0 1 0 70h-28"/>
+  </g>
+  <path d="M190 380h270" stroke="#d97706" stroke-width="16" stroke-linecap="round"/>
+</svg>

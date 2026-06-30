@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Desk lamp">
+  <rect width="640" height="480" fill="#f6fbff"/>
+  <path d="M250 370h160M320 370V245M320 245l90-90" stroke="#0f4c5c" stroke-width="24" stroke-linecap="round"/>
+  <path d="M395 125l95 55-45 78-95-55z" fill="#176b87"/>
+  <path d="M455 245l58 42" stroke="#f59e0b" stroke-width="14" stroke-linecap="round"/>
+  <rect x="255" y="370" width="130" height="35" rx="17" fill="#d97706"/>
+</svg>

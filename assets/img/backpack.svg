@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Canvas backpack">
+  <rect width="640" height="480" fill="#e8f6f9"/>
+  <path d="M240 160c0-54 35-90 80-90s80 36 80 90" fill="none" stroke="#0f4c5c" stroke-width="22" stroke-linecap="round"/>
+  <rect x="210" y="140" width="220" height="270" rx="46" fill="#d97706"/>
+  <rect x="245" y="255" width="150" height="95" rx="24" fill="#ffffff" opacity="0.82"/>
+  <path d="M250 185h140M265 305h110" stroke="#0f4c5c" stroke-width="14" stroke-linecap="round"/>
+</svg>
